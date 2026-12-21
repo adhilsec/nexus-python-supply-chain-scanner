@@ -14,7 +14,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install '.[test]'
-      - run: python -m unittest discover -s tests -v
+      - name: Run backend tests
+        run: python -m pytest -q -p no:cacheprovider
       - name: Analyze Python dependencies against public OSV data
         run: nexus requirements.txt --name "$GITHUB_REPOSITORY" --db "$RUNNER_TEMP/nexus.sqlite3"
       - name: Enforce high risk threshold
