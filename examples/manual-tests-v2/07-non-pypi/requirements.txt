@@ -1,0 +1,2 @@
+internal-widget @ https://internal.example/packages/internal_widget-1.0.0-py3-none-any.whl
+requests==2.31.0

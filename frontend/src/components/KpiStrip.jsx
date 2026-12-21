@@ -1,0 +1,2 @@
+import React from 'react'
+export function KpiStrip({ project = {} }) { const findings = project.findings || []; return <section className="kpi-strip" aria-label="Risk summary">{[['Score', project.score ?? '—'], ['Critical / High', findings.filter(f => ['critical','high'].includes(f.priority)).length], ['MAL-', findings.filter(f => f.is_malicious).length], ['Findings', findings.length]].map(([label,value]) => <div className="kpi-card" key={label}><span>{label}</span><strong>{value}</strong></div>)}</section> }

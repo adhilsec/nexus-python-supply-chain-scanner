@@ -1,0 +1,5 @@
+[
+  {"advisory_id":"CVE-FIXTURE-A","package":"demo-package","version":"1.0.0","approver":"security@example.invalid","justification":"test active waiver","expires_at":"2099-01-01T00:00:00Z"},
+  {"advisory_id":"CVE-FIXTURE-B","package":"demo-package","version":"1.0.0","approver":"security@example.invalid","justification":"test expired waiver","expires_at":"2020-01-01T00:00:00Z"},
+  {"advisory_id":"CVE-FIXTURE-C","package":"demo-package","version":"1.0.0","justification":"invalid missing approver","expires_at":"2099-01-01T00:00:00Z"}
+]

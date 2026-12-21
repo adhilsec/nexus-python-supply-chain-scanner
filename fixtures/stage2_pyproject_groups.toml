@@ -1,0 +1,10 @@
+[project]
+name = "stage2-fixture"
+version = "0.1.0"
+dependencies = ["requests>=2.31"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv.sources]
+internal-demo = { git = "https://git.example.invalid/internal-demo" }

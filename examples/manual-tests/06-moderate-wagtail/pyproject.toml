@@ -1,0 +1,4 @@
+[project]
+name = 'nexus-manual-test-06'
+version = '0.1.0'
+dependencies = ['wagtail==5.2.5']

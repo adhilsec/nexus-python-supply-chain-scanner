@@ -1,0 +1,25 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "NEXUS tester demo API",
+      "version": "0.1.0",
+      "bom-ref": "urn:nexus:tester-demo-api"
+    }
+  },
+  "components": [
+    {"type":"library","name":"Django","version":"2.2.12","purl":"pkg:pypi/django@2.2.12","bom-ref":"pkg:pypi/django@2.2.12"},
+    {"type":"library","name":"requests","version":"2.31.0","purl":"pkg:pypi/requests@2.31.0","bom-ref":"pkg:pypi/requests@2.31.0"},
+    {"type":"library","name":"urllib3","version":"1.26.3","purl":"pkg:pypi/urllib3@1.26.3","bom-ref":"pkg:pypi/urllib3@1.26.3"},
+    {"type":"library","name":"certifi","version":"2024.2.2","purl":"pkg:pypi/certifi@2024.2.2","bom-ref":"pkg:pypi/certifi@2024.2.2"},
+    {"type":"library","name":"charset-normalizer","version":"3.3.2","purl":"pkg:pypi/charset-normalizer@3.3.2","bom-ref":"pkg:pypi/charset-normalizer@3.3.2"},
+    {"type":"library","name":"idna","version":"3.6","purl":"pkg:pypi/idna@3.6","bom-ref":"pkg:pypi/idna@3.6"}
+  ],
+  "dependencies": [
+    {"ref":"urn:nexus:tester-demo-api","dependsOn":["pkg:pypi/django@2.2.12","pkg:pypi/requests@2.31.0"]},
+    {"ref":"pkg:pypi/requests@2.31.0","dependsOn":["pkg:pypi/urllib3@1.26.3","pkg:pypi/certifi@2024.2.2","pkg:pypi/charset-normalizer@3.3.2","pkg:pypi/idna@3.6"]}
+  ]
+}

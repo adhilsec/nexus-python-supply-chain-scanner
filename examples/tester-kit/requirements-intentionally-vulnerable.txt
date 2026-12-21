@@ -1,0 +1,8 @@
+# Safe NEXUS demo inventory only. Do not install these old pins in a real project.
+# The scanner reads package names and versions; it does not install or execute them.
+django==2.2.12
+requests==2.31.0
+urllib3==1.26.3
+certifi==2024.2.2
+charset-normalizer==3.3.2
+idna==3.6

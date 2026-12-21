@@ -1,0 +1,11 @@
+version = 1
+
+[[package]]
+name = "demo-package"
+version = "1.0.0"
+marker = "python_version < '3.11'"
+
+[[package]]
+name = "Demo_Package"
+version = "2.0.0"
+marker = "python_version >= '3.11'"
